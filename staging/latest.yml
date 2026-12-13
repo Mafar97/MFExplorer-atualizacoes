@@ -1,0 +1,8 @@
+version: 1.0.0
+files:
+  - url: MFExplorer-Setup-1.0.0.exe
+    sha512: z6ueTaMW9ZZGNJsMYvv1klTEiGa5MgUDaECuyq01FD08CshckC+u9bQGdQKh3C75fc0stJMXe7uHOD93txuCug==
+    size: 123734200
+path: MFExplorer-Setup-1.0.0.exe
+sha512: z6ueTaMW9ZZGNJsMYvv1klTEiGa5MgUDaECuyq01FD08CshckC+u9bQGdQKh3C75fc0stJMXe7uHOD93txuCug==
+releaseDate: '2026-12-13T03:24:29.092Z'

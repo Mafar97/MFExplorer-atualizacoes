@@ -1,0 +1,31 @@
+name: Publicar versão
+on:
+  push:
+    branches: [main]
+    paths: ['staging/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Montar instalador e criar a versão
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          cd staging
+          V=$(grep '^version:' latest.yml | awk '{print $2}')
+          EXE=$(grep '^path:' latest.yml | awk '{print $2}')
+          cat "$EXE".part-* > "$EXE"
+          sha=$(sha512sum "$EXE" | awk '{print $1}' | xxd -r -p | base64 -w0)
+          grep -q "$sha" latest.yml || { echo "Checksum não confere"; exit 1; }
+          gh release create "v$V" "$EXE" "$EXE.blockmap" latest.yml --title "MFExplorer $V" --notes-file notas.md --repo "$GITHUB_REPOSITORY"
+          cd ..
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git rm -rq staging
+          git commit -m "Versão $V publicada"
+          git push
