@@ -22,7 +22,7 @@ jobs:
           cat "$EXE".part-* > "$EXE"
           sha=$(sha512sum "$EXE" | awk '{print $1}' | xxd -r -p | base64 -w0)
           grep -q "$sha" latest.yml || { echo "Checksum não confere"; exit 1; }
-          gh release create "v$V" "$EXE" "$EXE.blockmap" latest.yml --title "MFExplorer $V" --notes-file notas.md --repo "$GITHUB_REPOSITORY"
+          gh release create "v$V" "$EXE" "$EXE.blockmap" latest.yml --title "MFRExplorer $V" --notes-file notas.md --repo "$GITHUB_REPOSITORY"
           cd ..
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
