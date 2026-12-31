@@ -1,6 +1,6 @@
-# Guia do MFExplorer
+# Guia do MFRExplorer
 
-O MFExplorer é um explorador de arquivos para Windows. Ele funciona junto com o Explorador do Windows, sem substituir nada. Se um dia você desinstalar, o Windows fica exatamente como era.
+O MFRExplorer é um explorador de arquivos para Windows. Ele funciona junto com o Explorador do Windows, sem substituir nada. Se um dia você desinstalar, o Windows fica exatamente como era.
 
 ## 1. Instalar e atualizar
 
@@ -67,7 +67,7 @@ O MFExplorer é um explorador de arquivos para Windows. Ele funciona junto com o
 ## 8. Mexer em arquivos
 
 - **Copiar, recortar, colar:** **Ctrl+C**, **Ctrl+X**, **Ctrl+V**, ou arraste. Arrastar no mesmo disco move; para outro disco copia. Segure **Ctrl** para forçar copiar e **Shift** para forçar mover.
-- Também funciona arrastar entre o MFExplorer e outros programas (Explorador do Windows, navegador, WhatsApp, etc.).
+- Também funciona arrastar entre o MFRExplorer e outros programas (Explorador do Windows, navegador, WhatsApp, etc.).
 - **Fila de cópia:** cópias e movimentações entram numa fila com velocidade, tempo restante e botões **Pausar**, **Retomar** e **Cancelar**. Abra com **Ctrl+J** ou clicando no aviso do rodapé.
 - **Quando já existe um arquivo com o mesmo nome:** por padrão mantém os dois. Mude em Configurações › Geral (substituir ou pular).
 - **Nova pasta:** **Ctrl+Shift+N**. **Novo arquivo:** botão **Novo** (texto, Markdown, HTML).
@@ -152,5 +152,5 @@ Todos podem ser trocados em **Configurações › Atalhos de teclado**: clique n
 
 - **Meus arquivos vão para a internet?** Não. O GitHub guarda só o código do programa e os instaladores. Suas fotos, documentos e pastas ficam só no seu computador.
 - **A busca não acha um arquivo novo.** A lista se atualiza sozinha a cada 6 horas e sempre que você abre uma pasta. Para atualizar tudo agora: Configurações › Busca › **Reconstruir agora**.
-- **Como desinstalar?** Configurações do Windows › Aplicativos › MFExplorer › Desinstalar. O Explorador do Windows continua igual.
+- **Como desinstalar?** Configurações do Windows › Aplicativos › MFRExplorer › Desinstalar. O Explorador do Windows continua igual.
 - **Onde ficam as configurações?** Configurações › Sobre › Pasta de configurações.
